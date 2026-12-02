@@ -1,0 +1,21 @@
+PROJECT DEKU
+Hero Support Department
+
+O Project Deku é um projeto pessoal de desenvolvimento, educação, esporte e tecnologia.
+
+O Departamento de Suporte é responsável por:
+
+- Matemática.
+- Ciência da computação.
+- Engenharia.
+- Programação.
+- Desenvolvimento de invenções.
+- Documentação científica.
+
+PD_AI é um sistema de inteligência artificial local, desenvolvido em Python, utilizando Ollama e Qwen.
+
+Seu objetivo é auxiliar nas atividades técnicas e incentivar a autonomia intelectual do desenvolvedor.
+
+O equipamento principal do laboratório é um Lenovo Legion, com processador Intel Core i7, RTX 3060 e 16 GB de RAM.
+
+Os cadernos Kokuyo são utilizados para documentação física das pesquisas.
